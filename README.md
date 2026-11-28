@@ -8,6 +8,12 @@ when a model, a prompt, a retrieval change or a tool change goes to production.
 It is not a framework. It is a set of short documents you copy into your own repo and fill in, plus three small
 scripts that check the filled-in documents, the eval numbers and the links.
 
+## Watch
+
+- Video walkthrough: [Golden Sets and Eval Gates: Test Your LLM App on Every Change](https://youtu.be/GHg1-jRGka0)
+- Video walkthrough: [Deploy an AI App to the Cloud: Cloud Run, Canary, Rollback](https://youtu.be/Ik35kncqBfQ)
+- Video walkthrough: [LLM Cost, Scaling to 1,000 Users and Safe Deploys](https://youtu.be/zrMGTiSirqA)
+
 ## Who it is for
 
 - Engineers who ship features built on a language model: chat, retrieval Q&A, agents with tools.
